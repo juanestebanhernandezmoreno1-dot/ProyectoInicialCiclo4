@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=RoadSegment
+comment0.text=\r\n\ RoadSegment\ -\ Representa\ un\ segmento\ de\ carretera\ entre\ dos\ puntos\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ 2.0\ (corregida)\r\n
+comment1.params=x1\ y1\ x2\ y2
+comment1.target=RoadSegment(int,\ int,\ int,\ int)
+comment1.text=\r\n\ Constructor\ que\ crea\ un\ segmento\ de\ carretera\ entre\ dos\ puntos\r\n\ @param\ x1\ Coordenada\ X\ del\ primer\ punto\r\n\ @param\ y1\ Coordenada\ Y\ del\ primer\ punto\r\n\ @param\ x2\ Coordenada\ X\ del\ segundo\ punto\r\n\ @param\ y2\ Coordenada\ Y\ del\ segundo\ punto\r\n
+comment2.params=
+comment2.target=void\ makeVisible()
+comment2.text=\r\n\ Hace\ visible\ el\ segmento\ de\ carretera\r\n
+comment3.params=
+comment3.target=void\ makeInvisible()
+comment3.text=\r\n\ Hace\ invisible\ el\ segmento\ de\ carretera\r\n
+numComments=4

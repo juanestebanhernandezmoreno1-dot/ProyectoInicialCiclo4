@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=SilkRoadContest
+comment1.params=days
+comment1.target=int[]\ solve(int[][])
+comment1.text=\r\n\ Resuelve\ el\ problema\ calculando\ la\ m\u00E1xima\ ganancia\ diaria\r\n
+comment2.params=days\ slow
+comment2.target=int[]\ simulate(int[][],\ boolean)
+comment2.text=\r\n\ Simula\ la\ soluci\u00F3n\ visualmente\r\n
+comment3.params=days
+comment3.target=int[]\ simulate(int[][])
+comment4.params=days
+comment4.target=int[]\ simulateQuiet(int[][])
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+comment5.text=\r\n\ Ejemplo\ de\ uso\r\n
+numComments=6

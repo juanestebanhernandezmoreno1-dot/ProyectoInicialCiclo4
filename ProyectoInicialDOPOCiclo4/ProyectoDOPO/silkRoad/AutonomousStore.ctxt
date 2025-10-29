@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=AutonomousStore
+comment0.text=\r\n\ Tienda\ Aut\u00F3noma\ -\ escoge\ su\ propia\ ubicaci\u00F3n\ \u00F3ptima\r\n
+comment1.params=suggestedLocation\ capacity\ stock
+comment1.target=AutonomousStore(int,\ int,\ int)
+comment2.params=robots\ roadLength
+comment2.target=void\ chooseOptimalLocation(java.util.Map,\ int)
+comment2.text=\r\n\ La\ tienda\ aut\u00F3noma\ puede\ elegir\ reubicarse\ estrat\u00E9gicamente\r\n\ @param\ robots\ Mapa\ de\ robots\ disponibles\r\n\ @param\ roadLength\ Longitud\ de\ la\ carretera\r\n
+comment3.params=
+comment3.target=void\ resetLocationChoice()
+comment4.params=
+comment4.target=void\ updateAppearance()
+numComments=5

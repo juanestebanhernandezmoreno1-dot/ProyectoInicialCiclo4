@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=TenderRobot
+comment1.params=location\ spawn
+comment1.target=TenderRobot(int,\ int)
+comment2.params=store\ requestedAmount
+comment2.target=int\ makePurchase(Store,\ int)
+numComments=3

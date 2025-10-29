@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=NeverBackRobot
+comment1.params=location\ spawn
+comment1.target=NeverBackRobot(int,\ int)
+comment2.params=newLocation
+comment2.target=boolean\ canMoveTo(int)
+comment3.params=location
+comment3.target=void\ setLocation(int)
+numComments=4
